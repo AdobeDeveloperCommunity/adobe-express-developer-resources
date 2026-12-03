@@ -80,6 +80,8 @@ Contributions are welcome!
 
 ### AI Agents & MCP
 
+- [Adobe Express Add-on Developer Assistant](https://thisismrali.github.io/addon-developer-assistant/) - An agent skill to plan, build, and package an add-on for testing in Adobe Express
+- [Express Add-on Reviewer](https://thisismrali.github.io/express-addon-review/) - An agent skill to check the panel, package, and listing before Marketplace submission
 - [Adobe Express Bridge](https://github.com/themorida-commits/adobe-express-bridge) - Local bridge enabling AI agents to manipulate Adobe Express documents, insert text and shapes, and export pages.
 - [Adobe Express Add-on Agent Skill](https://github.com/itsryanarmani/skills/blob/main/adobe-express-addon/SKILL.md) - Agent instructions covering add-on development, API integration, permissions, and marketplace submission.
 
